@@ -1,0 +1,73 @@
+{% extends 'main/base.html' %}
+
+{% block title %}
+Услуги
+{% endblock %}
+
+{% block content %}
+<section class="py-5 text-center container" xmlns="http://www.w3.org/1999/html">
+    <div class="row py-lg-5">
+      <div class="col-lg-6 col-md-8 mx-auto">
+        <h1 class="fw-light">Услуги компании достанейшн</h1>
+        <p class="lead text-body-secondary">Компания «Достанейшн» обеспечивает безопасную доставку грузов. Мы обладаем многолетним опытом в этой сфере и предлагаем широкий спектр услуг. Если вы цените безопасность и скорость доставки, обращайтесь к нам.</p>
+      </div>
+    </div>
+  </section>
+
+<div class="album py-5 bg-body-tertiary">
+    <div class="container">
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+        <div class="col">
+          <div class="card shadow-sm">
+             <img data-src="https://www.escortmotors.ru/7ecb31_c26d5f059db441d88226f839306ab343.jpg" data-rjs="https://www.escortmotors.ru/7ecb31_c26d5f059db441d88226f839306ab343.jpg" src="https://www.escortmotors.ru/7ecb31_c26d5f059db441d88226f839306ab343.jpg" >
+            <div class="card-body">
+              <p class="title h2">Курьерская доставка</p>
+               <p class="card-text">Срочная доставка по Москве и МО <br>
+
+                  Сверхсрочная доставка Москва  ➜ МО ➜ Москва
+               </p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" onclick="location.href='{% url 'Payment' %}'" class="btn btn-sm btn-outline-primary">Заказать </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow-sm">
+            <img data-src="https://static14.tgcnt.ru/posts/_0/cc/cc973949cb187b557db0608628823f11.jpg" data-rjs="https://static14.tgcnt.ru/posts/_0/cc/cc973949cb187b557db0608628823f11.jpg" src="https://static14.tgcnt.ru/posts/_0/cc/cc973949cb187b557db0608628823f11.jpg" >
+            <div class="card-body">
+               <p class="title h2">Доставка по России</p>
+              <p class="card-text">Перевозка опасных грузов <br>
+               Перевозка крупногабаритных грузов
+              </p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" onclick="location.href='{% url 'Payment' %}'" class="btn btn-sm btn-outline-primary">Заказать </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm">
+            <img data-src="https://wpassets.porttechnology.org/wp-content/uploads/2019/06/25174528/Canada_invests_in_Montreal_road_1280_800_84_s_c1.jpg" data-rjs="https://wpassets.porttechnology.org/wp-content/uploads/2019/06/25174528/Canada_invests_in_Montreal_road_1280_800_84_s_c1.jpg" src="https://wpassets.porttechnology.org/wp-content/uploads/2019/06/25174528/Canada_invests_in_Montreal_road_1280_800_84_s_c1.jpg" >
+            <div class="card-body">
+               <p class="title h2">Доставка для ПВЗ</p>
+              <p class="card-text">Фулфилмент <br> Доставка до маркетплейсов </p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" onclick="location.href='{% url 'Reserch' %}'" class="btn btn-sm btn-outline-primary">Заказать </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+{% endblock %}
