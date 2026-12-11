@@ -1,0 +1,151 @@
+{% extends 'main/base.html' %}
+{% load static %}
+{% block title %}
+Оформление заказа
+{% endblock %}
+
+{% block content %}
+
+
+
+<div class="container">
+  <main>
+    <div class="py-5 text-center">
+      <h2>Оформление заказа на вызов курьера</h2>
+    </div>
+
+
+      <div class="col-md-7 col-lg-8">
+        <h4 class="mb-3">Отправитель</h4>
+        <form class="needs-validation" novalidate="" method="post">
+          {% csrf_token %}
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label class="form-label">Контактное лицо</label>
+              {{ form.firstname }}
+            </div>
+            <div class="col-12">
+              <label class="form-label">Эл.почта</label>
+              {{form.Emails}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Номер телефона</label>
+              {{form.number}}
+            </div>
+
+            <div class="col-12">
+              <label  class="form-label">Населённый пункт</label>
+              {{form.adressciry}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Улица</label>
+              {{form.adresshome}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Дом, корпус, строение</label>
+              {{form.home}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Квартира, офис </label>
+              {{form.apartment}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Подъезд </label>
+              {{form.Entrance}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Домофон или код </label>
+              {{form.Intercom}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Этаж </label>
+              {{form.Floor}}
+            </div>
+          </div>
+
+          <h4 class="mb-3">Получатель</h4>
+
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label class="form-label">Контактное лицо</label>
+              {{form.firstname2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Эл.почта</label>
+              {{form.Emails2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Номер телефона</label>
+              {{form.number2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Населённый пункт</label>
+              {{form.adressciry2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Улица</label>
+              {{form.adresshome2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Дом, корпус, строение</label>
+              {{form.home2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Квартира, офис </label>
+              {{form.apartment2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Подъезд </label>
+              {{form.Entrance2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Домофон или код </label>
+              {{form.Intercom2}}
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Этаж </label>
+              {{form.Floor2}}
+            </div>
+            <br>
+          </div>
+          <br>
+  <button type="submit" class="order"><span class="default">Заказать доставку</span><span class="success">Доставка заказана
+    <svg viewbox="0 0 12 10">
+      <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+    </svg></span>
+  <div class="box"></div>
+  <div class="truck">
+    <div class="back"></div>
+    <div class="front">
+      <div class="window"></div>
+    </div>
+    <div class="light top"></div>
+    <div class="light bottom"></div>
+  </div>
+  <div class="lines"></div>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js'></script>
+  <script src="{% static 'main.js' %}"></script>
+  </button>
+
+        </form>
+      </div>
+  </main>
+</div>
+{% endblock %}
