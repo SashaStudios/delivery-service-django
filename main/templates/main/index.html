@@ -1,0 +1,67 @@
+{% extends 'main/base.html' %}
+{% load static %}
+{% block title %}
+Главная страница
+{% endblock %}
+
+{% block content %}
+      <div class="col-md-7 col-lg-8">
+        <h3 class="h2">ОТСЛЕДИТЬ НАПРАВЛЕНИЕ</h3>
+      <br>
+
+             <style>
+    .form-group {
+       display: flex;
+        align-items: center;
+    }
+
+    .form-group input[type="text"] {
+        float: left;
+        width: 70%; /* Ширина поля ввода */
+    }
+
+    .form-group button {
+ display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px; /* делает углы кнопки круглыми */
+    background-color: #1C212E; /* голубой цвет */
+    color: #fff; /* белый текст */
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 50px; /* Добавляем отступ снизу */
+    transition: background-color 0.3s ease; /* плавное изменение цвета фона при наведении */
+}
+
+.form-group button:hover {
+ display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px; /* делает углы кнопки круглыми */
+    background-color: #3498db; /* голубой цвет */
+    color: #fff; /* белый текст */
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* плавное изменение цвета фона при наведении */
+}
+}
+
+    }
+</style>
+
+<form>
+    <div class="form-group">
+
+        <input type="text" class="form-control" id="Departure" placeholder="1234567894235" value="" required="">
+
+
+       <script src="{% static 'mane.js' %}"></script>
+        <button type="button" onclick="validateForm()" >Отследить</button>
+    </div>
+</form>
+
+{% endblock %}
